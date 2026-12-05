@@ -40,6 +40,7 @@ Researcher with hands-on experience in Computer Vision, NLP, Reinforcement Learn
 |---------|------|-------|-------------|
 | [Tilewise](https://github.com/FranciscoPark/tilewise) | Game | TypeScript, React, Node.js, WebSocket | Original browser tile-rummy game for 2–6 players: play solo against computer players or host an online room from your own machine |
 | [bok-reports](https://github.com/FranciscoPark/bok-reports) | Claude Code skill | Python (stdlib) | Unofficial skill that searches Bank of Korea 조사연구 publications and downloads one PDF at a time (not affiliated with the Bank of Korea) |
+| [Rift Draft](https://github.com/FranciscoPark/lolontology) | Web app | JavaScript, Node.js, HTML/CSS | Personal local web app for League of Legends champion select: compares next-pick candidates using your champion pool, proficiency, team composition, and KR solo-queue Gold meta stats (as requested), with item build drafts and a champion–item relation graph ([web demo](https://franciscopark.github.io/lolontology/); not endorsed by Riot Games, not affiliated with OP.GG) |
 
 ---
 
