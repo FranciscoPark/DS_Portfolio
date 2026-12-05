@@ -34,6 +34,13 @@ Researcher with hands-on experience in Computer Vision, NLP, Reinforcement Learn
 | [LoL Champions EDA](https://github.com/FranciscoPark/lol_champs) | EDA | R, ggplot2 | League of Legends champion stats analysis & visualization |
 | [K-Means Clustering](https://github.com/FranciscoPark/DS_Portfolio/blob/main/K_Means.ipynb) | Machine Learning | scikit-learn | K-means clustering on IRIS dataset |
 
+### Side Projects
+
+| Project | Area | Stack | Description |
+|---------|------|-------|-------------|
+| [Tilewise](https://github.com/FranciscoPark/tilewise) | Game | TypeScript, React, Node.js, WebSocket | Original browser tile-rummy game for 2–6 players: play solo against computer players or host an online room from your own machine |
+| [bok-reports](https://github.com/FranciscoPark/bok-reports) | Claude Code skill | Python (stdlib) | Unofficial skill that searches Bank of Korea 조사연구 publications and downloads one PDF at a time (not affiliated with the Bank of Korea) |
+
 ---
 
 ## LeetCode
